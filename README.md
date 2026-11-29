@@ -4,7 +4,7 @@
   <img src="https://komarev.com/ghpvc/?username=hazal&label=Profil%20Görüntüleme&color=0e75b6&style=flat" alt="hazal" />
 </p>
 
-İstanbul Üniversitesi-Cerrahpaşa'da **Bilgisayar Mühendisliği** (2. sınıf) öğrencisiyim. Karmaşık sistemler, gerçek zamanlı veri akışları ve donanım-yazılım etkileşimi üzerine odaklanıyorum. Mühendislik disipliniyle, görev kritik (mission-critical) sistemler için yüksek performanslı çözümler üretmeyi hedefliyorum.
+İstanbul Üniversitesi-Cerrahpaşa'da **Bilgisayar Mühendisliği** (3. sınıf) öğrencisiyim. Karmaşık sistemler, gerçek zamanlı veri akışları ve donanım-yazılım etkileşimi üzerine odaklanıyorum. Mühendislik disipliniyle, görev kritik (mission-critical) sistemler için yüksek performanslı çözümler üretmeyi hedefliyorum.
 
 ---
 
