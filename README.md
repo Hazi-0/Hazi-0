@@ -1,4 +1,4 @@
-# Merhaba, ben Hazal 👋
+#  
 
 İstanbul Üniversitesi-Cerrahpaşa'da Bilgisayar Mühendisliği 3. sınıf öğrencisiyim, bir yandan da Elektrik-Elektronik Mühendisliği'nde çift anadal yapıyorum.
 
